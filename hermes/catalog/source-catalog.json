@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "example": {
+      "source_type": "document",
+      "versions": [
+        {
+          "source_version_id": "sver-example",
+          "path": "raw/documents/example/sver-example.md",
+          "raw_sha256": "ee3fff1d0416672eeefb143a8119903648d477f450fe5e9731a7ca1dead86cc9",
+          "status": "active"
+        }
+      ]
+    }
+  }
+}
